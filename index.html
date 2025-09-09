@@ -1,0 +1,107 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Exemplo de site simples e acessível em HTML e CSS." />
+  <title>Site Acessível</title>
+  <meta name="theme-color" content="#0d6efd" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header role="banner">
+    <div class="container" style="padding-block: 12px;">
+      <div class="footer-inner">
+        <a href="#" aria-label="Página inicial - Site Acessível">
+          <strong>Site Acessível</strong>
+        </a>
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li><a href="#conteudo" aria-current="page">Início</a></li>
+            <li><a href="#recursos">Recursos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="controls">
+          <button id="darkModeBtn" aria-label="Alternar modo escuro">🌙</button>
+          <button id="increaseText" aria-label="Aumentar tamanho do texto">A+</button>
+          <button id="decreaseText" aria-label="Diminuir tamanho do texto">A-</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="container hero" aria-labelledby="titulo-principal">
+      <h1 id="titulo-principal">Exemplo de site simples e acessível</h1>
+      <p>
+        Este template foca em boas práticas de acessibilidade.
+      </p>
+      <p>
+        <a class="btn" href="#recursos">Conhecer recursos de acessibilidade</a>
+      </p>
+    </section>
+
+    <section class="container" id="recursos" aria-labelledby="recursos-heading">
+      <h2 id="recursos-heading">Recursos de acessibilidade inclusos</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <h3>HTML semântico</h3>
+          <p>Uso correto de elementos estruturais.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Navegação por teclado</h3>
+          <p>Foco visível e link de pular para o conteúdo.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Contraste & cores</h3>
+          <p>Boa legibilidade e suporte a dark mode.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="exemplo-imagem">
+      <h2 id="exemplo-imagem">Imagens com texto alternativo</h2>
+      <figure class="card" style="text-align:center">
+        <img src="https://picsum.photos/seed/acessibilidade/800/320" alt="Pessoa utilizando teclado e leitor de tela em um computador" style="max-width:100%; height:auto; border-radius: 12px;" />
+        <figcaption>Exemplo de descrição alternativa.</figcaption>
+      </figure>
+    </section>
+
+    <section class="container" aria-labelledby="contato">
+      <h2 id="contato">Contato</h2>
+      <form aria-describedby="contato-dica" action="#" method="post">
+        <p id="contato-dica" class="hint">Os campos marcados com * são obrigatórios.</p>
+
+        <div>
+          <label for="nome">Nome *</label>
+          <input id="nome" name="nome" type="text" required placeholder="Seu nome completo" />
+        </div>
+
+        <div>
+          <label for="email">E-mail *</label>
+          <input id="email" name="email" type="email" required placeholder="voce@exemplo.com" />
+        </div>
+
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container" style="padding-block: 20px;">
+      <div class="footer-inner">
+        <p>&copy; <span id="ano"></span> Site Acessível. Feito com HTML + CSS.</p>
+        <p>
+          <a href="#" rel="nofollow">Política de Privacidade</a>
+          <span aria-hidden="true">·</span>
+          <a href="#conteudo">Voltar ao topo</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
